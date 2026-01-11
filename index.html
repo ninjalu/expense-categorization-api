@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorize API - Simple Transaction Categorization for Fintech Apps</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="py-6 px-4">
+        <div class="max-w-4xl mx-auto">
+            <span class="text-xl font-bold text-indigo-600">Categorize.dev</span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main class="px-4 py-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                Transaction Categorization API<br/>
+                <span class="text-indigo-600">10x Cheaper Than Plaid</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8">
+                Simple API to categorize transactions with 90%+ accuracy. Perfect for fintech apps, expense trackers, and accounting tools. Integrate in minutes, not weeks.
+            </p>
+
+            <!-- API Example -->
+            <div class="bg-gray-900 text-green-400 p-6 rounded-lg mb-8 text-left max-w-2xl mx-auto font-mono text-sm overflow-x-auto">
+                <div class="mb-4 text-gray-400">// Request</div>
+                <div class="mb-4">POST /v1/categorize<br/>
+                {<br/>
+                &nbsp;&nbsp;"description": "STARBUCKS #1234",<br/>
+                &nbsp;&nbsp;"amount": 5.47<br/>
+                }</div>
+
+                <div class="mb-2 text-gray-400">// Response</div>
+                <div>{<br/>
+                &nbsp;&nbsp;"category": "Food & Dining",<br/>
+                &nbsp;&nbsp;"merchant": "Starbucks",<br/>
+                &nbsp;&nbsp;"confidence": 0.96<br/>
+                }</div>
+            </div>
+
+            <!-- Value Props -->
+            <div class="grid md:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-2xl mb-2">🚀</div>
+                    <h3 class="font-semibold mb-2">Integrate in Minutes</h3>
+                    <p class="text-gray-600 text-sm">Simple REST API. No complex setup, no oauth flows, no account linking.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-2xl mb-2">💰</div>
+                    <h3 class="font-semibold mb-2">$0.01 Per Request</h3>
+                    <p class="text-gray-600 text-sm">10x cheaper than competitors. Free tier included. No hidden fees.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <div class="text-2xl mb-2">🎯</div>
+                    <h3 class="font-semibold mb-2">90%+ Accuracy</h3>
+                    <p class="text-gray-600 text-sm">Powered by ML. Handles messy transaction descriptions and cleans merchant names.</p>
+                </div>
+            </div>
+
+            <!-- Email Form -->
+            <form action="https://formspree.io/f/mvzzopag" method="POST" class="max-w-md mx-auto">
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <input
+                        type="email"
+                        name="email"
+                        required
+                        placeholder="Enter your email"
+                        class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    >
+                    <button
+                        type="submit"
+                        class="px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition whitespace-nowrap"
+                    >
+                        Get API Key
+                    </button>
+                </div>
+                <p class="text-sm text-gray-500 mt-2">
+                    Get early access with 10,000 free requests. No credit card required.
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <!-- Use Cases -->
+    <section class="py-12 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-center">Built for Fintech Developers</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="border-l-4 border-indigo-600 pl-4">
+                    <h3 class="font-semibold mb-2">Expense Tracking Apps</h3>
+                    <p class="text-gray-600 text-sm">Automatically categorize user transactions for budgeting, insights, and reporting.</p>
+                </div>
+                <div class="border-l-4 border-indigo-600 pl-4">
+                    <h3 class="font-semibold mb-2">Accounting Software</h3>
+                    <p class="text-gray-600 text-sm">Save users time by auto-categorizing expenses for tax prep and bookkeeping.</p>
+                </div>
+                <div class="border-l-4 border-indigo-600 pl-4">
+                    <h3 class="font-semibold mb-2">Business Banking</h3>
+                    <p class="text-gray-600 text-sm">Help SMBs understand spending patterns with intelligent transaction categorization.</p>
+                </div>
+                <div class="border-l-4 border-indigo-600 pl-4">
+                    <h3 class="font-semibold mb-2">Financial Dashboards</h3>
+                    <p class="text-gray-600 text-sm">Provide spending breakdowns and insights without building ML infrastructure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="py-12 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-center">Why Choose Categorize.dev?</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white rounded-lg shadow-sm">
+                    <thead>
+                        <tr class="border-b">
+                            <th class="px-6 py-4 text-left"></th>
+                            <th class="px-6 py-4 text-center font-bold text-indigo-600">Categorize.dev</th>
+                            <th class="px-6 py-4 text-center text-gray-500">Plaid/MX</th>
+                            <th class="px-6 py-4 text-center text-gray-500">Build In-House</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="px-6 py-4 font-semibold">Price per request</td>
+                            <td class="px-6 py-4 text-center text-green-600">$0.01</td>
+                            <td class="px-6 py-4 text-center">$0.05+</td>
+                            <td class="px-6 py-4 text-center">~$50k+ dev time</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="px-6 py-4 font-semibold">Integration time</td>
+                            <td class="px-6 py-4 text-center text-green-600">&lt;1 hour</td>
+                            <td class="px-6 py-4 text-center">Days-weeks</td>
+                            <td class="px-6 py-4 text-center">Months</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="px-6 py-4 font-semibold">Accuracy</td>
+                            <td class="px-6 py-4 text-center">90%+</td>
+                            <td class="px-6 py-4 text-center">95%+</td>
+                            <td class="px-6 py-4 text-center">Varies</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-semibold">Maintenance</td>
+                            <td class="px-6 py-4 text-center text-green-600">Zero</td>
+                            <td class="px-6 py-4 text-center">Minimal</td>
+                            <td class="px-6 py-4 text-center">Ongoing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-12 px-4 bg-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 text-center">Simple, Transparent Pricing</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-bold text-lg mb-2">Free</h3>
+                    <div class="text-3xl font-bold mb-4">$0<span class="text-sm text-gray-500">/mo</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li>✓ 1,000 requests/month</li>
+                        <li>✓ Standard categories</li>
+                        <li>✓ Email support</li>
+                    </ul>
+                    <p class="text-xs text-gray-500">Perfect for testing</p>
+                </div>
+                <div class="bg-indigo-600 text-white p-6 rounded-lg shadow-lg transform scale-105">
+                    <div class="text-xs font-semibold mb-2 text-indigo-200">MOST POPULAR</div>
+                    <h3 class="font-bold text-lg mb-2">Starter</h3>
+                    <div class="text-3xl font-bold mb-4">$49<span class="text-sm opacity-80">/mo</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li>✓ 10,000 requests included</li>
+                        <li>✓ $0.005 per extra request</li>
+                        <li>✓ Custom categories</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <p class="text-xs opacity-80">Most fintech apps</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-bold text-lg mb-2">Growth</h3>
+                    <div class="text-3xl font-bold mb-4">$199<span class="text-sm text-gray-500">/mo</span></div>
+                    <ul class="space-y-2 mb-6 text-sm">
+                        <li>✓ 50,000 requests included</li>
+                        <li>✓ $0.003 per extra request</li>
+                        <li>✓ Custom categories</li>
+                        <li>✓ SLA guarantee</li>
+                    </ul>
+                    <p class="text-xs text-gray-500">High-volume apps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-12 px-4">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-4">Ready to Simplify Transaction Categorization?</h2>
+            <p class="text-gray-600 mb-6">Join the waitlist and get 10,000 free requests when we launch.</p>
+            <form action="https://formspree.io/f/mvzzopag" method="POST" class="max-w-md mx-auto">
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <input
+                        type="email"
+                        name="email"
+                        required
+                        placeholder="Enter your email"
+                        class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    >
+                    <button
+                        type="submit"
+                        class="px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition whitespace-nowrap"
+                    >
+                        Get Early Access
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 px-4 text-center text-gray-500 text-sm border-t">
+        © 2026 Categorize.dev. All rights reserved.
+    </footer>
+
+</body>
+</html>
